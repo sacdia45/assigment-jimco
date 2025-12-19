@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       
+// Creating student objects using object literals
+let student1 = {
+    name: "Ali",
+    age: 20,
+    city: "Mogadishu"
+};
+
+let student2 = {
+    name: "Amina",
+    age: 22,
+    city: "Hargeisa"
+};
+
+let student3 = {
+    name: "Hassan",
+    age: 21,
+    city: "Kismayo"
+};
+
+// Display student information
+console.log("Student 1:", student1);
+console.log("Student 2:", student2);
+console.log("Student 3:", student3);
+
+  Function (Employee)
+
+// Constructor function
+function Employee(id, name, position, salary) {
+    this.id = id;
+    this.name = name;
+    this.position = position;
+    this.salary = salary;
+}
+
+// Creating employee objects using new keyword
+let emp1 = new Employee(1, "Mohamed", "Manager", 800);
+let emp2 = new Employee(2, "Fatima", "Accountant", 600);
+let emp3 = new Employee(3, "Abdi", "Clerk", 400);
+
+// Display employee information
+console.log("Employee 1:", emp1);
+console.log("Employee 2:", emp2);
+console.log("Employee 3:", emp3);
+
+  Syntax (Car)
+
+// Creating class
+class Car {
+    constructor(brand, model, year) {
+        this.brand = brand;
+        this.model = model;
+        this.year = year;
+    }
+}
+
+// Creating car objects using new keyword
+let car1 = new Car("Toyota", "Corolla", 2020);
+let car2 = new Car("Honda", "Civic", 2019);
+let car3 = new Car("Hyundai", "Elantra", 2021);
+
+// Display car information
+console.log("Car 1:", car1);
+console.log("Car 2:", car2);
+console.log("Car 3:", car3);
+
+    </script>
+</body>
+</html>
